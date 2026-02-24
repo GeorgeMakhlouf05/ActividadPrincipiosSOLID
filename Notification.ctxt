@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Notification
+comment1.params=title\ message\ recipient
+comment1.target=Notification(java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getMessage()
+comment3.params=
+comment3.target=java.lang.String\ getRecipient()
+numComments=4
