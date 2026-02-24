@@ -1,7 +1,7 @@
 #BlueJ class context
 comment0.target=SMSChannel
-comment1.params=provider\ countryCode
-comment1.target=SMSChannel(java.lang.String,\ java.lang.String)
+comment1.params=provider
+comment1.target=SMSChannel(java.lang.String)
 comment2.params=notification
 comment2.target=void\ send(Notification)
 numComments=3

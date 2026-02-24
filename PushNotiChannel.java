@@ -1,17 +1,15 @@
 public class PushNotiChannel implements Channel {
-    private String smtpServer;
-    private int port;
-    private boolean connected;
 
-    public PushNotiChannel(String smtpServer, int port) {
-        this.smtpServer = smtpServer;
-        this.port = port;
-        this.connected = true;
+    private String appName;
+
+    public PushNotiChannel(String appName) {
+        this.appName = appName;
     }
 
+    @Override
     public void send(Notification notification) {
-        System.out.println("Sending push notification to " 
-            + notification.getRecipient() + ": "
-            + notification.getMessage());
+        System.out.println("Push notification sent to "
+                + notification.getRecipient()
+                + ": " + notification.getMessage());
     }
-}
+}//SRP AND LSP

@@ -1,17 +1,15 @@
 public class SMSChannel implements Channel {
+
     private String provider;
-    private boolean active;
-    private String countryCode;
 
-    public SMSChannel(String provider, String countryCode) {
+    public SMSChannel(String provider) {
         this.provider = provider;
-        this.countryCode = countryCode;
-        this.active = true;
     }
 
+    @Override
     public void send(Notification notification) {
-        System.out.println("Sending SMS to " 
-            + notification.getRecipient() + ": "
-            + notification.getMessage());
+        System.out.println("SMS sent to "
+                + notification.getRecipient()
+                + ": " + notification.getMessage());
     }
-}
+} //SRP AND LSP

@@ -1,16 +1,15 @@
 public class NotificationScheduler {
+
     private Notification notification;
-    private String scheduledTime;
-    private boolean scheduled;
+    private String time;
 
     public NotificationScheduler(Notification notification, String time) {
         this.notification = notification;
-        this.scheduledTime = time;
-        this.scheduled = true;
+        this.time = time;
     }
 
     public void schedule(Channel channel) {
-        System.out.println("Scheduled at " + scheduledTime);
+        System.out.println("Scheduled at: " + time);
         channel.send(notification);
     }
-}
+}//SRP

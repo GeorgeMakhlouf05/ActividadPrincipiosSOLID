@@ -1,4 +1,6 @@
 public class Notification {
+    //SRP
+
     private String title;
     private String message;
     private String recipient;
